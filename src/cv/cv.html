@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!--
+    Source of src/website/docs/CV.pdf. After editing, open this file in Chrome and print it:
+    A4, no margins, background graphics on, save over src/website/docs/CV.pdf.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Filip Ermenkov, CV</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=block">
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { width: 210mm; height: 297mm; padding: 12mm 15mm 10mm; font: 350 8.9pt/1.45 'Geologica', Arial, sans-serif; color: #1b2628; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+h1 { font-size: 27pt; font-weight: 650; line-height: 1; letter-spacing: -.03em; color: #0a1214; }
+.role { margin-top: 2mm; font-size: 11.5pt; font-weight: 500; color: #a4561f; }
+.contact { margin-top: 3mm; display: flex; flex-wrap: wrap; gap: .4mm 5mm; color: #4a5a5c; }
+.contact i { flex-basis: 100%; }
+.summary { margin-top: 4mm; font-size: 9.5pt; }
+h2 { margin: 4.6mm 0 2.2mm; padding-bottom: 1mm; border-bottom: .3mm solid #d9a27e; font-size: 11.5pt; font-weight: 600; line-height: 1.2; color: #0a1214; }
+.row { display: grid; grid-template-columns: 30mm 1fr; gap: 4mm; break-inside: avoid; }
+.row + .row { margin-top: 2.4mm; }
+.when { color: #a4561f; }
+h3 { font-size: 9.6pt; font-weight: 600; line-height: 1.35; color: #0a1214; }
+.row p { color: #37474a; }
+.tight + .tight { margin-top: 1mm; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 9mm; }
+.cols .row { grid-template-columns: 17mm 1fr; }
+b { font-weight: 550; color: #0a1214; }
+</style>
+</head>
+<body>
+<header>
+    <div>
+        <h1>Filip Ermenkov</h1>
+        <p class="role">Site Reliability Engineer Intern, focused on Cloud and DevOps</p>
+        <p class="contact">
+            <a href="mailto:f.ermenkov@gmail.com">f.ermenkov@gmail.com</a>
+            <a href="tel:+359888553360">+359 88 855 3360</a>
+            <span>Sofia, Bulgaria</span>
+            <i></i>
+            <a href="https://best-resume-ever.com">best-resume-ever.com</a>
+            <a href="https://www.linkedin.com/in/filip-ermenkov">linkedin.com/in/filip-ermenkov</a>
+            <a href="https://github.com/Filip-Ermenkov">github.com/Filip-Ermenkov</a>
+        </p>
+    </div>
+</header>
+
+<p class="summary">Computer science student working in site reliability at SAP Labs, certified in AWS, Terraform and Kubernetes. I&nbsp;build infrastructure on AWS and automate the path from commit to production.</p>
+
+<h2>Experience</h2>
+<div class="row"><p class="when">Aug 2026 – Present</p><div>
+    <h3>Site Reliability Engineer Intern, Database Maintenance, SAP Labs</h3>
+    <p>Maintain databases, and optimise and extend the internal tools the team relies on. Automate manual work, mostly in Python and TypeScript, and configure CI/CD with GitHub Actions and Jenkins. Work in Cloud Foundry and in accounts on AWS, Google Cloud, Azure and Alibaba Cloud.</p>
+</div></div>
+<div class="row"><p class="when">2026 (3 months)</p><div>
+    <h3>Student Intern, SAP Labs</h3>
+    <p>Built ChronoVCS, a browser-based version control platform, in a team internship organised by the Technical University of Sofia. Worked on user authentication, containerised services, Terraform infrastructure and the pipelines that deploy to Amazon EKS.</p>
+</div></div>
+<div class="row"><p class="when">2024 – 2025</p><div>
+    <h3>Unreal Engine 5 Game Programmer, Meta Savages</h3>
+    <p>Scripted in Blueprints, created animations and designed levels for real-world game projects as part of a professional team.</p>
+</div></div>
+<div class="row"><p class="when">2022 (2 weeks)</p><div>
+    <h3>Software Development Intern, DXC Technology</h3>
+    <p>Built a Flask application with a team that retrieved temperature data from the internet and displayed it in the browser.</p>
+</div></div>
+
+<h2>Certifications</h2>
+<div class="row tight"><p class="when">AWS</p><p><a href="https://www.credly.com/badges/2b61876a-2309-4007-9aa3-0cbf0ede46fe/public_url"><b>AWS Certified Solutions Architect – Associate</b></a></p></div>
+<div class="row tight"><p class="when">HashiCorp</p><p><a href="https://www.credly.com/badges/18569db9-d1ec-47f6-8371-99ff21843d8f/public_url"><b>HashiCorp Certified: Terraform Associate (004)</b></a></p></div>
+<div class="row tight"><p class="when">Linux Foundation</p><p><a href="https://www.credly.com/badges/563d8402-e0a5-4903-b279-52802bc59b55/public_url"><b>CKA: Certified Kubernetes Administrator</b></a></p></div>
+
+<h2>Projects</h2>
+<div class="row"><p class="when">Best QR Generator Ever</p><div>
+    <p><a href="https://github.com/Filip-Ermenkov/Best-QR-Generator-Ever">Highly available QR code generator whose pods scale with demand and reach S3 through temporary credentials.</a> <b>Amazon EKS, Terraform, Docker, FastAPI, Next.js</b></p>
+</div></div>
+<div class="row"><p class="when">Best Resume Ever</p><div>
+    <p><a href="https://github.com/Filip-Ermenkov/Best-Resume-Ever">Personal site on a private S3 origin with a serverless visitor API, Slack alerts and deployments without long-lived AWS keys.</a> <b>CloudFront, Lambda, DynamoDB, CloudFormation, GitHub Actions</b></p>
+</div></div>
+<div class="row"><p class="when">Best Online Shop Ever</p><div>
+    <p><a href="https://github.com/Filip-Ermenkov/Best-Online-Shop-Ever">Serverless online shop, in development, with tests, security scans and infrastructure checks in its pipeline.</a> <b>AWS Lambda, Terraform, GitHub Actions, Next.js</b></p>
+</div></div>
+
+<h2>Skills</h2>
+<div class="row tight"><p class="when">Cloud</p><p>AWS (EKS, Lambda, S3, CloudFront, DynamoDB, CloudWatch, WAF), Cloud Foundry</p></div>
+<div class="row tight"><p class="when">DevOps</p><p>Terraform, CloudFormation, Kubernetes, Docker, GitHub Actions, Jenkins, Git, Linux</p></div>
+<div class="row tight"><p class="when">Programming</p><p>Python, TypeScript, JavaScript, Bash, C++, C, Java, YAML, HTML, CSS</p></div>
+
+<h2>Education</h2>
+<div class="row tight"><p class="when">2024 – 2028</p><p><b>Bachelor’s in Computer Science</b>, Technical University of Sofia (expected 2028)</p></div>
+<div class="row tight"><p class="when">2019 – 2024</p><p><b>System Programming</b>, Technology School “Electronic Systems” (TUES)</p></div>
+
+<div class="cols">
+<div><h2>Awards</h2>
+<div class="row tight"><p class="when">Apr 2024</p><p><b>Best embedded project</b>, codbex</p></div>
+<div class="row tight"><p class="when">Apr 2023</p><p><b>Best embedded project</b>, DXC Technology</p></div></div>
+<div><h2>Languages</h2>
+<div class="row tight"><p class="when">Bulgarian</p><p>Native</p></div>
+<div class="row tight"><p class="when">English</p><p>C1 Advanced</p></div></div>
+</div>
+</body>
+</html>
