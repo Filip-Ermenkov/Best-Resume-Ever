@@ -31,9 +31,12 @@ jobs:
       - name: Sync Bucket Content Folder To S3
         run: |
           echo "Syncing src/website/ folder to S3 bucket..."
+          # Browsers check for a newer version on every visit; CloudFront keeps
+          # its copy until the invalidation step below clears it.
           aws s3 sync src/website/ s3://crc-frontend-bucket/ \
             --delete \
             --acl bucket-owner-full-control \
+            --cache-control "public, max-age=0, s-maxage=31536000, must-revalidate" \
             --no-progress
 
       - name: Get CloudFront Distribution IDs For The Domain
